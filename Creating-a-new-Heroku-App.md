@@ -13,4 +13,5 @@ If you don't know hot to create a new Heroku App follow the steps bellow:
 4. Fill the fields according your needs.
 
 **Final result**
+
 <img src="https://boostingmy.github.io/vsts-heroku-tasks/Pages/img/wiki/creating-heroku-app-001.png" width="400">
